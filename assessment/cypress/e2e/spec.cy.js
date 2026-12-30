@@ -1,5 +1,5 @@
 describe("Fetch Joke App", () => {
-  const url = "http://localhost:5173";
+  const url = "http://3.108.237.236:8081/";
 
   beforeEach(() => {
     cy.visit(url);

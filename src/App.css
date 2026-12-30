@@ -1,0 +1,94 @@
+
+/* Main page container */
+.app-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f5f5f5;
+    padding: 20px;
+  }
+  
+  /* White joke card */
+  .joke-card {
+    width: 100%;
+    max-width: 450px;
+    background-color: #ffffff;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Heading */
+  .joke-card h1 {
+    font-size: 24px;
+    color: #333333;
+    margin-top: 0;
+    margin-bottom: 10px;
+  }
+  
+  /* Description */
+  .description {
+    font-size: 13px;
+    color: #777777;
+    margin-bottom: 15px;
+  }
+  
+  /* Main button */
+  .joke-card button {
+    background-color: #087ff5;
+    color: white;
+    border: none;
+    padding: 9px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  
+  /* Disabled button */
+  .joke-card button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+  
+  /* Joke content */
+  .joke-content {
+    margin-top: 15px;
+  }
+  
+  /* Initial message */
+  .initial-message {
+    color: #888888;
+    font-size: 13px;
+  }
+  
+  /* Successful joke */
+  .joke-text {
+    color: #333333;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  
+  /* Error message */
+  .error-message {
+    color: red;
+    font-size: 13px;
+  }
+  
+  /* Try again button */
+  .retry-button {
+    background: none !important;
+    color: #087ff5 !important;
+    padding: 0 !important;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+  
+  /* Responsive design */
+  @media (max-width: 480px) {
+    .joke-card {
+      padding: 22px;
+    }
+  }
+  
